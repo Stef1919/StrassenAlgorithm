@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="mpirun" type="Application" factoryName="Application">
+    <envs>
+      <env name="MPJ_HOME" value="D:\.FAKS\strasen\StrassenAlgorithm\mpj-v0_44" />
+    </envs>
+    <option name="MAIN_CLASS_NAME" value="porazdeljeno.Main" />
+    <module name="StrassenAlgorithm" />
+    <option name="VM_PARAMETERS" value="-jar $MPJ_HOME$\lib\starter.jar -np 8" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
